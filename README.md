@@ -1,2 +1,5 @@
-# hello-world
-This repository is for practicing the GitHub Flow.
+# Hello World
+
+Hi, I'm Moin Uddin.
+
+I'm a Computer Science student learning GitHub, C++, Python, and Web Development.
